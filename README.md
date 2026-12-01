@@ -178,6 +178,16 @@ Languages, frameworks, and tools I use and keep learning.
 
 <br>
 
+### ✦ Star spotlight
+
+<div align="center">
+
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories&sort=stargazers"><img src="./assets/star-report.svg" width="700" alt="Stars earned, starred repositories and most popular projects" /></a>
+
+[Explore my most starred projects](https://github.com/y2kbeatzz-dot?tab=repositories&sort=stargazers)
+
+</div>
+
 ### ✦ GitHub activity
 
 <div align="center">
