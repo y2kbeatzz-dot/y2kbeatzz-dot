@@ -182,23 +182,17 @@ Languages, frameworks, and tools I use and keep learning.
 
 <div align="center">
 
-<a href="https://github.com/y2kbeatzz-dot"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=y2kbeatzz-dot&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=00a878&icon_color=00a878&text_color=839b91" alt="GitHub contribution statistics" /></a>
-<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=y2kbeatzz-dot&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=00a878&text_color=839b91" alt="Most used public repository languages" /></a>
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/public-projects.svg" width="700" alt="Public repositories, original projects, stars and forks" /></a>
 
-<a href="https://github.com/y2kbeatzz-dot"><img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=y2kbeatzz-dot&bg_color=00000000&color=839b91&line=00a878&point=94e2d5&hide_border=true&area=true&area_color=00a878" alt="Recent public contribution activity graph" /></a>
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/language-report.svg" width="480" alt="Primary languages across public original repositories" /></a>
 
-[Explore repositories](https://github.com/y2kbeatzz-dot?tab=repositories) · [View contributions](https://github.com/y2kbeatzz-dot)
+<br>
 
-<sub>Public GitHub activity and repository language breakdown; third-party cards may be cached or temporarily unavailable.</sub>
+[![Explore repositories](https://img.shields.io/badge/Explore_repositories-00a878?style=flat-square&logo=github&logoColor=white)](https://github.com/y2kbeatzz-dot?tab=repositories)
+[![View contributions](https://img.shields.io/badge/View_contributions-94e2d5?style=flat-square&logo=github&logoColor=171322)](https://github.com/y2kbeatzz-dot)
+[![Refresh status](https://github.com/y2kbeatzz-dot/y2kbeatzz-dot/actions/workflows/profile-reports.yml/badge.svg)](https://github.com/y2kbeatzz-dot/y2kbeatzz-dot/actions/workflows/profile-reports.yml)
 
-<details>
-<summary>Repository statistics — local snapshot</summary>
-
-<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/public-projects.svg" width="700" alt="Public repository statistics snapshot" /></a>
-
-<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/language-report.svg" width="480" alt="Repository language report snapshot" /></a>
-
-</details>
+<sub>Repository statistics are generated from GitHub public data and refreshed daily by GitHub Actions. Language distribution counts primary languages by repository, not lines of code.</sub>
 
 </div>
 
