@@ -6,11 +6,15 @@
 
 **Ksyusha · she/her · developer & creator**
 
-Minimal interfaces. Expressive motion. Software with personality.<br>
-Building for macOS, iOS, and beyond.
+<a href="https://y2kbeatzz-dot.github.io/Ksyusha-Portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1400&color=00A878&center=true&vCenter=true&width=550&lines=Building+software+with+personality;macOS+%2B+iOS+%2B+VRChat;Design.+Experiment.+Create." alt="Building software with personality; macOS, iOS and VRChat; Design, Experiment, Create" /></a>
+
+୨୧ Minimal interfaces, expressive motion, and software with personality.<br>
+I build tools I wish already existed.<br>
+Apps, VRChat creator tools, personal interfaces, and projects that help people connect.
 
 [![Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-00a878?style=for-the-badge&logoColor=white)](https://y2kbeatzz-dot.github.io/Ksyusha-Portfolio/)
 [![Explore projects](https://img.shields.io/badge/EXPLORE_PROJECTS-c4a7ff?style=for-the-badge&logo=github&logoColor=171322)](https://github.com/y2kbeatzz-dot?tab=repositories)
+[![CrystalTalk](https://img.shields.io/badge/TRY_CRYSTALTALK-94e2d5?style=for-the-badge&logoColor=171322)](https://y2kbeatzz-dot.github.io/crystaltalk/)
 
 </div>
 
@@ -20,6 +24,7 @@ Building for macOS, iOS, and beyond.
 
 [![Followers](https://img.shields.io/github/followers/y2kbeatzz-dot?style=flat-square&logo=github&color=00a878&label=Followers)](https://github.com/y2kbeatzz-dot?tab=followers)
 [![Stars earned](https://img.shields.io/github/stars/y2kbeatzz-dot?style=flat-square&logo=github&color=c4a7ff&label=Stars%20earned)](https://github.com/y2kbeatzz-dot?tab=repositories&sort=stargazers)
+[![Public projects](https://img.shields.io/badge/Explore-public%20projects-94e2d5?style=flat-square&logo=github&logoColor=171322)](https://github.com/y2kbeatzz-dot?tab=repositories)
 
 [Projects](#-latest-creations) · [Toolbox](#-my-toolbox) · [Star spotlight](#-star-spotlight) · [Activity](#-github-activity)
 
@@ -46,6 +51,8 @@ My interactive portfolio brings together my projects, creative work, and technic
 #### ✨ RIFT
 **Swipe it away. Watch it arrive.**
 
+[![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/RIFT?style=flat-square&color=00a878&logo=github)](https://github.com/y2kbeatzz-dot/RIFT/stargazers) [![Last commit](https://img.shields.io/github/last-commit/y2kbeatzz-dot/RIFT?style=flat-square&color=c4a7ff)](https://github.com/y2kbeatzz-dot/RIFT/commits)
+
 A native iPhone and Mac companion for nearby file transfers, clipboard sharing and Apple Music handoff, with customizable portal animations.
 
 [Website](https://y2kbeatzz-dot.github.io/RIFT/) · [Source](https://github.com/y2kbeatzz-dot/RIFT) · [Releases](https://github.com/y2kbeatzz-dot/RIFT/releases)
@@ -55,6 +62,8 @@ A native iPhone and Mac companion for nearby file transfers, clipboard sharing a
 
 #### ⭐ Winklet
 **A little star with a big personality.**
+
+[![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/Winklet?style=flat-square&color=00a878&logo=github)](https://github.com/y2kbeatzz-dot/Winklet/stargazers) [![Last commit](https://img.shields.io/github/last-commit/y2kbeatzz-dot/Winklet?style=flat-square&color=c4a7ff)](https://github.com/y2kbeatzz-dot/Winklet/commits)
 
 A customizable macOS desktop companion with expressive eyes, music reactions, dancing and battery reminders. Currently in beta.
 
@@ -73,6 +82,8 @@ A customizable macOS desktop companion with expressive eyes, music reactions, da
 #### 💬 CrystalTalk
 **Your words. Your way.**
 
+[![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/crystaltalk?style=flat-square&color=00a878&logo=github)](https://github.com/y2kbeatzz-dot/crystaltalk/stargazers) [![Last commit](https://img.shields.io/github/last-commit/y2kbeatzz-dot/crystaltalk?style=flat-square&color=c4a7ff)](https://github.com/y2kbeatzz-dot/crystaltalk/commits)
+
 A free VRChat communication companion for iPhone, iPad, and Android. Send phrase buttons or typed messages to the chatbox through OSC.
 
 Made with nonverbal people in mind, and for anyone who prefers not to use their mic.
@@ -84,6 +95,8 @@ Made with nonverbal people in mind, and for anyone who prefers not to use their 
 
 #### 🛠️ Crystal VRC Toolkit
 **Less searching. More creating.**
+
+[![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/crystal-vrc-toolkit?style=flat-square&color=00a878&logo=github)](https://github.com/y2kbeatzz-dot/crystal-vrc-toolkit/stargazers) [![Last commit](https://img.shields.io/github/last-commit/y2kbeatzz-dot/crystal-vrc-toolkit?style=flat-square&color=c4a7ff)](https://github.com/y2kbeatzz-dot/crystal-vrc-toolkit/commits)
 
 A Unity workspace bringing VRChat avatar and world resources together: a searchable tool hub, material and blendshape editing, project checks, and quick actions.
 
@@ -99,6 +112,8 @@ Distributed through VCC / ALCOM.
 #### 🌑 After The High
 **Awareness, recovery, and remembrance.**
 
+[![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/After-The-High?style=flat-square&color=00a878&logo=github)](https://github.com/y2kbeatzz-dot/After-The-High/stargazers) [![Last commit](https://img.shields.io/github/last-commit/y2kbeatzz-dot/After-The-High?style=flat-square&color=c4a7ff)](https://github.com/y2kbeatzz-dot/After-The-High/commits)
+
 A drug-awareness project bringing overdose prevention, recovery information, music, remembrance, and help resources together.
 
 [Visit the site](https://y2kbeatzz-dot.github.io/After-The-High/) · [Repository](https://github.com/y2kbeatzz-dot/After-The-High)
@@ -109,6 +124,8 @@ A drug-awareness project bringing overdose prevention, recovery information, mus
 #### 💜 Through Every Season
 **A space for coping and connection.**
 
+[![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/Through-Every-Season?style=flat-square&color=00a878&logo=github)](https://github.com/y2kbeatzz-dot/Through-Every-Season/stargazers) [![Last commit](https://img.shields.io/github/last-commit/y2kbeatzz-dot/Through-Every-Season?style=flat-square&color=c4a7ff)](https://github.com/y2kbeatzz-dot/Through-Every-Season/commits)
+
 A self-harm and suicide awareness website with coping ideas, support resources, optional music, and seasonal themes.
 
 [Visit the site](https://y2kbeatzz-dot.github.io/Through-Every-Season/) · [Repository](https://github.com/y2kbeatzz-dot/Through-Every-Season)
@@ -117,18 +134,30 @@ A self-harm and suicide awareness website with coping ideas, support resources, 
 </tr>
 </table>
 
-### ✦ More projects
+### More from my corner of GitHub
 
-| Project | Explore |
+| Project | What it’s for |
 | :--- | :--- |
-| VRChat Avatar Tagger | [Source](https://github.com/y2kbeatzz-dot/vrchat-avatar-tagger) |
-| Crystal GIF PFP | [Source](https://github.com/y2kbeatzz-dot/crystal-gif-pfp) |
-| Jarvis Desktop Voice Assistant | [Source](https://github.com/y2kbeatzz-dot/Jarvis-Desktop-Voice-Assistant) |
-| Crystal Lyrics | [Source](https://github.com/y2kbeatzz-dot/Crystal-Lyrics) |
-| Solstice | [Source](https://github.com/y2kbeatzz-dot/Solstice) |
-| Crystal Wallpaper Studio | [Source](https://github.com/y2kbeatzz-dot/Crystal-Wallpaper-Studio) |
+| [VRChat Avatar Tagger](https://github.com/y2kbeatzz-dot/vrchat-avatar-tagger) | Bulk-apply VRChat Content Warning tags from the command line. |
+| [Crystal GIF PFP](https://github.com/y2kbeatzz-dot/crystal-gif-pfp) | A browser extension for animated profile pictures on YouTube. |
 
-[Browse all public projects](https://github.com/y2kbeatzz-dot?tab=repositories)
+### What I like working on
+
+- **VRChat & Unity:** avatar utilities, creator workflows, OSC, and custom interfaces.
+- **Desktop & browser:** Cross-platform apps, launchers, wallpaper customization, and UI experiments.
+- **Music & media:** players, lyrics, visualizers, animated artwork, and media widgets.
+- **Mobile:** communication tools and small personal apps for phones and tablets.
+
+### ✦ Project directory
+
+Explore more public work and experiments.
+
+| Project | Repository | Activity |
+| :--- | :--- | :--- |
+| Jarvis Desktop Voice Assistant | [Source](https://github.com/y2kbeatzz-dot/Jarvis-Desktop-Voice-Assistant) | [![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/Jarvis-Desktop-Voice-Assistant?style=flat-square&color=00a878)](https://github.com/y2kbeatzz-dot/Jarvis-Desktop-Voice-Assistant/stargazers) |
+| Crystal Lyrics | [Source](https://github.com/y2kbeatzz-dot/Crystal-Lyrics) | [![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/Crystal-Lyrics?style=flat-square&color=00a878)](https://github.com/y2kbeatzz-dot/Crystal-Lyrics/stargazers) |
+| Solstice | [Source](https://github.com/y2kbeatzz-dot/Solstice) | [![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/Solstice?style=flat-square&color=00a878)](https://github.com/y2kbeatzz-dot/Solstice/stargazers) |
+| Crystal Wallpaper Studio | [Source](https://github.com/y2kbeatzz-dot/Crystal-Wallpaper-Studio) | [![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/Crystal-Wallpaper-Studio?style=flat-square&color=00a878)](https://github.com/y2kbeatzz-dot/Crystal-Wallpaper-Studio/stargazers) |
 
 ### ✦ My toolbox
 
@@ -187,9 +216,9 @@ Languages, frameworks, and tools I use and keep learning.
 
 <div align="center">
 
-<a href="https://github.com/y2kbeatzz-dot?tab=repositories&sort=stargazers"><img src="./assets/star-report.svg" width="700" alt="Stars earned and most popular public projects" /></a>
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories&sort=stargazers"><img src="./assets/star-report.svg" width="700" alt="Stars earned, starred repositories and most popular projects" /></a>
 
-[Most starred projects](https://github.com/y2kbeatzz-dot?tab=repositories&sort=stargazers)
+[Explore my most starred projects](https://github.com/y2kbeatzz-dot?tab=repositories&sort=stargazers)
 
 </div>
 
@@ -197,13 +226,36 @@ Languages, frameworks, and tools I use and keep learning.
 
 <div align="center">
 
-<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/public-projects.svg" width="700" alt="Public repository statistics" /></a>
+[![Total stars earned](https://img.shields.io/github/stars/y2kbeatzz-dot?style=for-the-badge&logo=github&label=Total%20stars%20earned&color=00a878)](https://github.com/y2kbeatzz-dot?tab=repositories&q=&type=&language=&sort=stargazers)
 
-<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/language-report.svg" width="480" alt="Primary languages across public repositories" /></a>
+</div>
 
-[Repositories](https://github.com/y2kbeatzz-dot?tab=repositories) · [Contribution history](https://github.com/y2kbeatzz-dot) · [Report updates](https://github.com/y2kbeatzz-dot/y2kbeatzz-dot/actions/workflows/profile-reports.yml)
+<div align="center">
 
-<sub>Public repository reports are refreshed daily.</sub>
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/public-projects.svg" width="700" alt="Public repositories, original projects, stars and forks" /></a>
+
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/language-report.svg" width="480" alt="Primary languages across public original repositories" /></a>
+
+<br>
+
+[![Explore repositories](https://img.shields.io/badge/Explore_repositories-00a878?style=flat-square&logo=github&logoColor=white)](https://github.com/y2kbeatzz-dot?tab=repositories)
+[![View contributions](https://img.shields.io/badge/View_contributions-94e2d5?style=flat-square&logo=github&logoColor=171322)](https://github.com/y2kbeatzz-dot)
+[![Refresh status](https://github.com/y2kbeatzz-dot/y2kbeatzz-dot/actions/workflows/profile-reports.yml/badge.svg)](https://github.com/y2kbeatzz-dot/y2kbeatzz-dot/actions/workflows/profile-reports.yml)
+
+<details>
+<summary><b>More contribution insights</b></summary>
+
+<br>
+
+<a href="https://github.com/y2kbeatzz-dot"><img width="520" src="https://streak-stats.demolab.com?user=y2kbeatzz-dot&theme=transparent&hide_border=true&ring=00A878&fire=00A878&currStreakLabel=00A878" alt="GitHub contribution streak" /></a>
+
+<a href="https://github.com/y2kbeatzz-dot"><img width="700" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=y2kbeatzz-dot&theme=github_dark" alt="GitHub contribution history" /></a>
+
+<sub>Optional external widgets; availability and cache timing depend on their providers.</sub>
+
+</details>
+
+<sub>Repository statistics are generated from GitHub public data and refreshed daily by GitHub Actions. Language distribution counts primary languages by repository, not lines of code.</sub>
 
 </div>
 
@@ -213,6 +265,9 @@ Languages, frameworks, and tools I use and keep learning.
 
 **build it · break it · fix it · make it feel like me**
 
-[GitHub](https://github.com/y2kbeatzz-dot) · [Portfolio](https://y2kbeatzz-dot.github.io/Ksyusha-Portfolio/)
+<sub>Thank you for exploring my little corner of GitHub. ♡</sub>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-c4a7ff?style=for-the-badge&logo=github&logoColor=171322)](https://github.com/y2kbeatzz-dot)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00a878?style=for-the-badge&logoColor=white)](https://y2kbeatzz-dot.github.io/Ksyusha-Portfolio/)
 
 </div>
