@@ -67,6 +67,28 @@ def main():
         body += text(x, 119, label, 13, "#8b949e")
     body += text(24, 157, f"Updated {date} • Public repositories only", 11, "#8b949e")
     (assets / "public-projects.svg").write_text(svg(700, 180, "Public GitHub project statistics", body), encoding="utf-8")
+    ranked = sorted(repos, key=lambda r: (-r["stargazers_count"], r["name"].lower()))
+    starred = [r for r in ranked if r["stargazers_count"] > 0]
+    stars = sum(r["stargazers_count"] for r in repos)
+    top = starred[:6]
+    body = text(24, 38, "Star spotlight", 23, "#94e2d5")
+    body += text(24, 66, "Community appreciation across public repositories", 13, "#8b949e")
+    for i, (label, value) in enumerate([("Stars earned", stars), ("Starred projects", len(starred)), ("Most stars on one repo", max((r["stargazers_count"] for r in repos), default=0))]):
+        x = 24 + i * 220
+        body += f'<rect x="{x}" y="83" width="210" height="83" rx="12" fill="#15251f"/>'
+        body += text(x+14, 120, value, 28, "#94e2d5") + text(x+14, 147, label, 12)
+    body += text(24, 200, "Most starred repositories", 18, "#c4a7ff")
+    for i, r in enumerate(top):
+        y = 234 + i * 44
+        count = r["stargazers_count"]
+        body += text(24, y, r["name"][:45], 14)
+        body += f'<rect x="380" y="{y-12}" width="245" height="12" rx="6" fill="#21262d"/><rect x="380" y="{y-12}" width="{245*count/max(1,top[0]["stargazers_count"]):.1f}" height="12" rx="6" fill="#00a878"/>'
+        body += text(645, y, count, 14, "#94e2d5")
+    if not top:
+        body += text(24, 234, "No public stars recorded yet.", 14)
+    height = 270 + max(1, len(top))*44
+    body += text(24, height-18, f"Updated {date} • Public repositories only", 11, "#8b949e")
+    (assets / "star-report.svg").write_text(svg(700, height, "GitHub star spotlight", body), encoding="utf-8")
     print(json.dumps({"repositories": len(repos), "languages": dict(languages)}))
 
 if __name__ == "__main__":
