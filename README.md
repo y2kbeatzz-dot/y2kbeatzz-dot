@@ -21,7 +21,7 @@ Apps, VRChat creator tools, personal interfaces, and projects that help people c
 
 ### ୨୧ A little about me
 
-I work across macOS, Windows, and Linux, exploring desktop development, web experiences, and VRChat creator tools. I enjoy minimal design, emerald accents, interactive motion, music, and making everyday software feel more personal.
+I build across macOS, iOS, Windows, and Linux, with a growing focus on native Apple experiences, expressive desktop apps, interactive websites, and VRChat creator tools. I enjoy minimal design, emerald accents, interactive motion, music, and making everyday software feel more personal.
 
 My projects range from mobile communication apps to desktop experiments and awareness websites. Some are practical, some are cozy, and some start with “why doesn’t this exist already?”
 
@@ -30,6 +30,33 @@ My projects range from mobile communication apps to desktop experiments and awar
 My interactive portfolio brings together my projects, creative work, and technical interests. Explore customizable themes, glass-inspired interfaces, interactive artwork, optional 3D effects, and a built-in music player.
 
 [Visit my portfolio](https://y2kbeatzz-dot.github.io/Ksyusha-Portfolio/) · [Source code](https://github.com/y2kbeatzz-dot/Ksyusha-Portfolio)
+
+### ✦ Latest creations
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ✨ RIFT
+**Swipe it away. Watch it arrive.**
+
+A native iPhone and Mac companion for nearby file transfers, clipboard sharing and Apple Music handoff, with customizable portal animations.
+
+[Website](https://y2kbeatzz-dot.github.io/RIFT/) · [Source](https://github.com/y2kbeatzz-dot/RIFT) · [Releases](https://github.com/y2kbeatzz-dot/RIFT/releases)
+
+</td>
+<td width="50%" valign="top">
+
+#### ⭐ Winklet
+**A little star with a big personality.**
+
+A customizable macOS desktop companion with expressive eyes, music reactions, dancing and battery reminders. Currently in beta.
+
+[Source](https://github.com/y2kbeatzz-dot/Winklet) · [Releases](https://github.com/y2kbeatzz-dot/Winklet/releases)
+
+</td>
+</tr>
+</table>
 
 ### In the spotlight
 
@@ -113,6 +140,7 @@ Languages and tools I use and keep learning:
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" height="46" alt="JavaScript" /></a>
 <a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" height="46" alt="Node.js" /></a>
 <br><br>
+<a href="https://www.swift.org/" title="Swift"><img src="https://skillicons.dev/icons?i=swift" height="46" alt="Swift" /></a>
 <a href="https://www.electronjs.org/" title="Electron"><img src="https://skillicons.dev/icons?i=electron" height="46" alt="Electron" /></a>
 <a href="https://unity.com/" title="Unity"><img src="https://skillicons.dev/icons?i=unity" height="46" alt="Unity" /></a>
 <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" height="46" alt="Git" /></a>
