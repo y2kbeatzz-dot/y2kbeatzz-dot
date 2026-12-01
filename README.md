@@ -182,6 +182,12 @@ Languages, frameworks, and tools I use and keep learning.
 
 <div align="center">
 
+[![Total stars earned](https://img.shields.io/github/stars/y2kbeatzz-dot?style=for-the-badge&logo=github&label=Total%20stars%20earned&color=00a878)](https://github.com/y2kbeatzz-dot?tab=repositories&q=&type=&language=&sort=stargazers)
+
+</div>
+
+<div align="center">
+
 <a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/public-projects.svg" width="700" alt="Public repositories, original projects, stars and forks" /></a>
 
 <a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/language-report.svg" width="480" alt="Primary languages across public original repositories" /></a>
