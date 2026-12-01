@@ -125,29 +125,35 @@ A self-harm and suicide awareness website with coping ideas, support resources, 
 - **Music & media:** players, lyrics, visualizers, animated artwork, and media widgets.
 - **Mobile:** communication tools and small personal apps for phones and tablets.
 
-### My toolbox
+### ✦ My toolbox
 
-Languages and tools I use and keep learning:
+Languages, frameworks, and tools I use and keep learning.
 
 <div align="center">
 
-<a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs" height="46" alt="C#" /></a>
-<a href="https://dotnet.microsoft.com/" title=".NET"><img src="https://skillicons.dev/icons?i=dotnet" height="46" alt=".NET" /></a>
-<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python" height="46" alt="Python" /></a>
-<a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="https://skillicons.dev/icons?i=powershell" height="46" alt="PowerShell" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" height="46" alt="HTML" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css" height="46" alt="CSS" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" height="46" alt="JavaScript" /></a>
-<a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" height="46" alt="Node.js" /></a>
-<br><br>
-<a href="https://www.swift.org/" title="Swift"><img src="https://skillicons.dev/icons?i=swift" height="46" alt="Swift" /></a>
-<a href="https://www.electronjs.org/" title="Electron"><img src="https://skillicons.dev/icons?i=electron" height="46" alt="Electron" /></a>
-<a href="https://unity.com/" title="Unity"><img src="https://skillicons.dev/icons?i=unity" height="46" alt="Unity" /></a>
-<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" height="46" alt="Git" /></a>
-<a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" height="46" alt="VS Code" /></a>
-<a href="https://visualstudio.microsoft.com/" title="Visual Studio"><img src="https://skillicons.dev/icons?i=visualstudio" height="46" alt="Visual Studio" /></a>
-<a href="https://www.microsoft.com/windows" title="Windows"><img src="https://skillicons.dev/icons?i=windows" height="46" alt="Windows" /></a>
-<a href="https://www.linux.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux" height="46" alt="Linux" /></a>
+**Languages & web**
+
+<img src="https://skillicons.dev/icons?i=swift,cs,python,js,html,css,bash,powershell&perline=8" alt="Swift, C#, Python, JavaScript, HTML, CSS, Bash, PowerShell" />
+
+**App development & creative tools**
+
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,electron,unity,blender,cmake&perline=8" alt=".NET, Node.js, Electron, Unity, Blender, CMake" />
+
+**Development environment**
+
+<img src="https://skillicons.dev/icons?i=apple,linux,arch,windows,git,github,vscode,visualstudio&perline=8" alt="Apple, Linux, Arch Linux, Windows, Git, GitHub, VS Code, Visual Studio" />
+
+<br>
+
+<img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" />
+<img src="https://img.shields.io/badge/SwiftUI-FA7343?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+<img src="https://img.shields.io/badge/Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black" alt="Homebrew" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/VRChat_OSC-00a878?style=flat-square" alt="VRChat OSC" />
+
+<br>
+
+**macOS · iOS · Windows · Linux**
 
 </div>
 
