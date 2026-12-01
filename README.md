@@ -13,7 +13,7 @@ Apps, VRChat creator tools, personal interfaces, and projects that help people c
 [![Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-00a878?style=for-the-badge&logoColor=white)](https://y2kbeatzz-dot.github.io/Ksyusha-Portfolio/)
 [![Explore projects](https://img.shields.io/badge/EXPLORE_PROJECTS-c4a7ff?style=for-the-badge&logo=github&logoColor=171322)](https://github.com/y2kbeatzz-dot?tab=repositories)
 [![CrystalTalk](https://img.shields.io/badge/TRY_CRYSTALTALK-94e2d5?style=for-the-badge&logoColor=171322)](https://y2kbeatzz-dot.github.io/crystaltalk/)
-[![Find me](https://img.shields.io/badge/FIND_ME-f5c2e7?style=for-the-badge&logoColor=171322)](https://guns.lol/life999)
+[![About my work](https://img.shields.io/badge/ABOUT_MY_WORK-f5c2e7?style=for-the-badge&logoColor=171322)](https://y2kbeatzz-dot.github.io/Ksyusha-Portfolio/#)
 
 </div>
 
@@ -133,23 +133,42 @@ Languages, frameworks, and tools I use and keep learning.
 
 **Languages & web**
 
-<img src="https://skillicons.dev/icons?i=swift,cs,python,js,html,css,bash,powershell&perline=8" alt="Swift, C#, Python, JavaScript, HTML, CSS, Bash, PowerShell" />
+<a href="https://www.swift.org/" title="Swift"><img src="https://skillicons.dev/icons?i=swift" width="46" alt="Swift" /></a>
+<a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs" width="46" alt="C#" /></a>
+<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python" width="46" alt="Python" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="46" alt="JavaScript" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" width="46" alt="HTML" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css" width="46" alt="CSS" /></a>
+<a href="https://www.gnu.org/software/bash/" title="Bash"><img src="https://skillicons.dev/icons?i=bash" width="46" alt="Bash" /></a>
+<a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="https://skillicons.dev/icons?i=powershell" width="46" alt="PowerShell" /></a>
 
 **App development & creative tools**
 
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,electron,unity,blender,cmake&perline=8" alt=".NET, Node.js, Electron, Unity, Blender, CMake" />
+<a href="https://dotnet.microsoft.com/" title=".NET"><img src="https://skillicons.dev/icons?i=dotnet" width="46" alt=".NET" /></a>
+<a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="46" alt="Node.js" /></a>
+<a href="https://www.electronjs.org/" title="Electron"><img src="https://skillicons.dev/icons?i=electron" width="46" alt="Electron" /></a>
+<a href="https://unity.com/" title="Unity"><img src="https://skillicons.dev/icons?i=unity" width="46" alt="Unity" /></a>
+<a href="https://www.blender.org/" title="Blender"><img src="https://skillicons.dev/icons?i=blender" width="46" alt="Blender" /></a>
+<a href="https://cmake.org/" title="CMake"><img src="https://skillicons.dev/icons?i=cmake" width="46" alt="CMake" /></a>
 
 **Development environment**
 
-<img src="https://skillicons.dev/icons?i=apple,linux,arch,windows,git,github,vscode,visualstudio&perline=8" alt="Apple, Linux, Arch Linux, Windows, Git, GitHub, VS Code, Visual Studio" />
+<a href="https://developer.apple.com/" title="Apple"><img src="https://skillicons.dev/icons?i=apple" width="46" alt="Apple" /></a>
+<a href="https://www.linux.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="46" alt="Linux" /></a>
+<a href="https://archlinux.org/" title="Arch Linux"><img src="https://skillicons.dev/icons?i=arch" width="46" alt="Arch Linux" /></a>
+<a href="https://www.microsoft.com/windows" title="Windows"><img src="https://skillicons.dev/icons?i=windows" width="46" alt="Windows" /></a>
+<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" width="46" alt="Git" /></a>
+<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="46" alt="GitHub" /></a>
+<a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="46" alt="VS Code" /></a>
+<a href="https://visualstudio.microsoft.com/" title="Visual Studio"><img src="https://skillicons.dev/icons?i=visualstudio" width="46" alt="Visual Studio" /></a>
 
 <br>
 
-<img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" />
-<img src="https://img.shields.io/badge/SwiftUI-FA7343?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
-<img src="https://img.shields.io/badge/Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black" alt="Homebrew" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/VRChat_OSC-00a878?style=flat-square" alt="VRChat OSC" />
+<a href="https://developer.apple.com/xcode/"><img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode" /></a>
+<a href="https://developer.apple.com/xcode/swiftui/"><img src="https://img.shields.io/badge/SwiftUI-FA7343?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" /></a>
+<a href="https://brew.sh/"><img src="https://img.shields.io/badge/Homebrew-FBB040?style=flat-square&logo=homebrew&logoColor=black" alt="Homebrew" /></a>
+<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /></a>
+<a href="https://docs.vrchat.com/docs/osc-overview"><img src="https://img.shields.io/badge/VRChat_OSC-00a878?style=flat-square" alt="VRChat OSC" /></a>
 
 <br>
 
@@ -159,16 +178,29 @@ Languages, frameworks, and tools I use and keep learning.
 
 <br>
 
-<details>
-<summary><b>A peek at my public projects</b></summary>
-
-<br>
+### ✦ GitHub activity
 
 <div align="center">
-<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/public-projects.svg" width="700" alt="Public GitHub repository statistics for y2kbeatzz-dot" /></a>
-</div>
+
+<a href="https://github.com/y2kbeatzz-dot"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=y2kbeatzz-dot&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=00a878&icon_color=00a878&text_color=839b91" alt="GitHub contribution statistics" /></a>
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=y2kbeatzz-dot&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=00a878&text_color=839b91" alt="Most used public repository languages" /></a>
+
+<a href="https://github.com/y2kbeatzz-dot"><img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=y2kbeatzz-dot&bg_color=00000000&color=839b91&line=00a878&point=94e2d5&hide_border=true&area=true&area_color=00a878" alt="Recent public contribution activity graph" /></a>
+
+[Explore repositories](https://github.com/y2kbeatzz-dot?tab=repositories) · [View contributions](https://github.com/y2kbeatzz-dot)
+
+<sub>Public GitHub activity and repository language breakdown; third-party cards may be cached or temporarily unavailable.</sub>
+
+<details>
+<summary>Repository statistics — local snapshot</summary>
+
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/public-projects.svg" width="700" alt="Public repository statistics snapshot" /></a>
+
+<a href="https://github.com/y2kbeatzz-dot?tab=repositories"><img src="./assets/language-report.svg" width="480" alt="Repository language report snapshot" /></a>
 
 </details>
+
+</div>
 
 ---
 
@@ -176,12 +208,7 @@ Languages, frameworks, and tools I use and keep learning.
 
 **build it · break it · fix it · make it feel like me**
 
-[GitHub](https://github.com/y2kbeatzz-dot) · [guns.lol](https://guns.lol/life999)
-
-<br><br>
-
-<a href="https://github.com/y2kbeatzz-dot?tab=repositories">
-<img src="./assets/language-report.svg" width="480" alt="Languages across my GitHub repositories — circular language report" />
-</a>
+[![GitHub](https://img.shields.io/badge/GITHUB-c4a7ff?style=for-the-badge&logo=github&logoColor=171322)](https://github.com/y2kbeatzz-dot)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00a878?style=for-the-badge&logoColor=white)](https://y2kbeatzz-dot.github.io/Ksyusha-Portfolio/)
 
 </div>
