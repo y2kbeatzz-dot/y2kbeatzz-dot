@@ -79,7 +79,7 @@ A customizable macOS desktop companion with expressive eyes, music reactions, da
 <tr>
 <td width="50%" valign="top">
 
-#### 💬 CrystalTalk
+#### 💬 VelaVoice
 **Your words. Your way.**
 
 [![Stars](https://img.shields.io/github/stars/y2kbeatzz-dot/crystaltalk?style=flat-square&color=00a878&logo=github)](https://github.com/y2kbeatzz-dot/crystaltalk/stargazers) [![Last commit](https://img.shields.io/github/last-commit/y2kbeatzz-dot/crystaltalk?style=flat-square&color=c4a7ff)](https://github.com/y2kbeatzz-dot/crystaltalk/commits)
