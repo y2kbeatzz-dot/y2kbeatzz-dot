@@ -88,7 +88,7 @@ A free VRChat communication companion for iPhone, iPad, and Android. Send phrase
 
 Made with nonverbal people in mind, and for anyone who prefers not to use their mic.
 
-[Website & downloads](https://y2kbeatzz-dot.github.io/crystaltalk/) · [Repository](https://github.com/y2kbeatzz-dot/crystaltalk)
+[Website & downloads](https://y2kbeatzz-dot.github.io/VelaVoice/) · [Repository](https://github.com/y2kbeatzz-dot/crystaltalk)
 
 </td>
 <td width="50%" valign="top">
